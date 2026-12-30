@@ -6,12 +6,12 @@
 <title>Making Steam easier to navigate | Yidan Wang</title>
 <meta name="description" content="Case study: usability testing and card sorting to simplify the Steam website.">
 <meta name="author" content="Yidan Wang">
-<meta name="theme-color" content="#143629">
+<meta name="theme-color" content="#0f2a44">
 <meta property="og:title" content="Making Steam easier to navigate | Yidan Wang">
 <meta property="og:description" content="Case study: usability testing and card sorting to simplify the Steam website.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23143629'/%3E%3Cpath d='M8 8l8 9 8-9M16 17v8' stroke='white' stroke-width='3.5' fill='none'/%3E%3C/svg%3E">
-<link rel="preload" href="./fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f2a44'/%3E%3Cpath d='M8 8l8 9 8-9M16 17v8' stroke='white' stroke-width='3.5' fill='none'/%3E%3C/svg%3E">
+<link rel="preload" href="./fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="./stylesheet/main.css">
 </head>
 <body>
@@ -25,26 +25,27 @@
 <header class="case-top"><div class="wrap"><h1>Making Steam easier to navigate</h1><p>Even experienced players struggled to find basic information on Steam. We tested why, restructured the navigation, and tested again.</p></div></header>
 <div class="wrap">
 <dl class="facts"><div><dt>My role</dt><dd>Moderated usability sessions, analyzed the results, shaped the new information architecture</dd></div><div><dt>Methods</dt><dd>Heuristic evaluation, usability testing, card sorting, persona, prototyping</dd></div><div><dt>Team</dt><dd>Yidan Wang, Azhar Nazir, Declan Baxter, Ketan Kulkarni, Morgana Da Rocha Mella</dd></div><div><dt>When</dt><dd>January to April 2022, course project at Humber College</dd></div></dl>
-<section class="step"><h2>The problem</h2><div><p>Steam is one of the largest online game stores. Its menus mix genres, themes, hardware and support, with labels that don't always match the words players use. We set out to learn which everyday tasks this made harder.</p>
+<section class="step"><h2>What was the problem?</h2><div><p>Steam is one of the largest online game stores. Its menus mix genres, themes, hardware and support, with labels that don't always match the words players use. We set out to learn which everyday tasks this made harder.</p>
 <figure><img src="./img/steam-problem.webp" width="830" height="600" loading="lazy" alt="Steam categories menu with overlapping groups circled in red"><figcaption>The original categories menu. Circled groups overlap or sit under unclear headings.</figcaption></figure></div></section>
-<section class="step"><h2>What we tested</h2><div><p>We first reviewed the site against five common user goals and ranked the issues by severity. Then we ran usability sessions on the live site to see where people actually got stuck.</p>
+<section class="step"><h2>What did you test?</h2><div><p>We first reviewed the site against five common user goals and ranked the issues by severity. Then we ran usability sessions on the live site to see where people actually got stuck.</p>
 <div class="scroll" tabindex="0" role="region" aria-label="Usability test results"><table><caption>Results on the existing website, by participant.</caption><thead><tr><th scope="col">Task</th><th scope="col">P1</th><th scope="col">P2</th><th scope="col">P3</th><th scope="col">P4</th><th scope="col">P5</th><th scope="col">P6</th><th scope="col">P7</th><th scope="col">P8</th><th scope="col">P9</th><th scope="col">P10</th><th scope="col">P11</th><th scope="col">Passed</th></tr></thead><tbody><tr><th scope="row">Find the most recently released PC game</th><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td class=f>Fail</td><td class=f>Fail</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td class="n">9 of 11</td></tr><tr><th scope="row">Find a featured game and add an extension pack to the cart</th><td class=f>Fail</td><td>Pass</td><td class=f>Fail</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td class=f>Fail</td><td class="n">8 of 11</td></tr><tr><th scope="row">Read a community review</th><td class=f>Fail</td><td class=f>Fail</td><td>Pass</td><td>Pass</td><td class=f>Fail</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td class=f>Fail</td><td class="n">7 of 11</td></tr><tr><th scope="row">Find out when the most users are playing</th><td class=f>Fail</td><td class=f>Fail</td><td>Pass</td><td class=f>Fail</td><td>Pass</td><td>Pass</td><td class=f>Fail</td><td>Pass</td><td>Pass</td><td class=f>Fail</td><td class=f>Fail</td><td class="n">5 of 11</td></tr><tr><th scope="row">Add friends</th><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td class=f>Fail</td><td class="n">10 of 11</td></tr></tbody></table></div>
 <h3>Labels didn't match expectations</h3><p>Inconsistent and unfamiliar wording left people unsure where to go.</p>
 <h3>Every page showed too much</h3><p>Participants described the amount of information on screen as very challenging to understand.</p></div></section>
-<section class="step"><h2>What we changed</h2><div><h3>A simpler structure</h3><p>Through card sorting we grouped scattered items under fewer headings, renamed unclear categories and removed redundant ones.</p>
+<section class="step"><h2>What did you change?</h2><div><h3>A simpler structure</h3><p>Through card sorting we grouped scattered items under fewer headings, renamed unclear categories and removed redundant ones.</p>
 <figure><img src="./img/steam-cards.webp" width="1243" height="613" loading="lazy" alt="Card sort showing the original categories and the final grouping"><figcaption>Original categories on the left, final grouping on the right.</figcaption></figure>
 <h3>A tighter scope</h3><p>Our research showed that two of the five goals were rarely attempted or noticed, so we focused the redesign on three: find a newly released game, find a game review, and send a friend request.</p>
 <figure><img src="./img/steam-persona.webp" width="1152" height="902" loading="lazy" alt="Persona of a 28 year old professional who plays with friends"><figcaption>The persona we used to keep the three goals grounded.</figcaption></figure>
 <h3>A testable prototype</h3><p>We designed 34 pages covering the three goals, with new game details and friends sections. A second round of testing surfaced new problems, which we fixed in the final version.</p>
 <figure><a href="./img/steam-prototype.webp"><img src="./img/steam-prototype.webp" loading="lazy" alt="Overview of the prototype pages, grouped by user goal"></a><figcaption>Prototype pages for the final flows. Select the image to enlarge it.</figcaption></figure></div></section>
-<section class="step"><h2>The result</h2><div><p class="lead">The revised prototype reached a 100% success rate in usability testing.</p><p>This result covers the three redesigned tasks in a prototype, so it is evidence for the new flows and not for the whole site.</p>
+<section class="step"><h2>Did it work?</h2><div><p><mark>The revised prototype reached a 100% success rate in usability testing.</mark></p><p>This result covers the three redesigned tasks in a prototype, so it is evidence for the new flows and not for the whole site.</p>
 <h3>What I would look at next</h3><ul><li>Extension packs: explain what each pack includes and which game version it needs.</li><li>Game stats: make them easier to find, add filters and sorting, and include smaller games.</li></ul></div></section>
-<section class="step"><h2>Try it</h2><div><iframe class="proto" loading="lazy" title="Clickable Steam prototype in Figma" allowfullscreen src="https://www.figma.com/embed?embed_host=share&amp;url=https%3A%2F%2Fwww.figma.com%2Fproto%2FyVurTTXvhMxFF2FW7b6zXw%2FPrototype---5111%3Fnode-id%3D433%253A2%26scaling%3Dscale-down%26page-id%3D236%253A3%26starting-point-node-id%3D433%253A2"></iframe></div></section>
+<section class="step"><h2>Can I try it?</h2><div><iframe class="proto" loading="lazy" title="Clickable Steam prototype in Figma" allowfullscreen src="https://www.figma.com/embed?embed_host=share&amp;url=https%3A%2F%2Fwww.figma.com%2Fproto%2FyVurTTXvhMxFF2FW7b6zXw%2FPrototype---5111%3Fnode-id%3D433%253A2%26scaling%3Dscale-down%26page-id%3D236%253A3%26starting-point-node-id%3D433%253A2"></iframe></div></section>
 <nav class="next" aria-label="Case studies"><a href="./index.html#work">All work</a><a href="./CovidApp.html">Next: One place to book a vaccine in Ontario</a></nav></div>
 </main>
 <footer><div class="wrap">
-<div><h2>Let's talk research</h2><p><a href="mailto:grace.wang.yidan@gmail.com">grace.wang.yidan@gmail.com</a><br><a href="https://www.linkedin.com/in/grace-yidan-wang/">LinkedIn</a></p></div>
-<p class="small">&copy; Yidan Wang. Rebuilt with Claude, December 2026.</p>
+<h2>My turn. What are you trying to find out?</h2>
+<p class="to"><a href="mailto:grace.wang.yidan@gmail.com">grace.wang.yidan@gmail.com</a></p>
+<p class="links"><a href="https://www.linkedin.com/in/grace-yidan-wang/">LinkedIn</a><a href="./Resume_Yidan%20Wang.pdf">Resume (PDF)</a><span>&copy; Yidan Wang</span></p>
 </div></footer>
 </body>
 </html>

@@ -6,12 +6,12 @@
 <title>One place to book a vaccine in Ontario | Yidan Wang</title>
 <meta name="description" content="Case study: a single booking flow for COVID vaccination appointments in Ontario.">
 <meta name="author" content="Yidan Wang">
-<meta name="theme-color" content="#143629">
+<meta name="theme-color" content="#0f2a44">
 <meta property="og:title" content="One place to book a vaccine in Ontario | Yidan Wang">
 <meta property="og:description" content="Case study: a single booking flow for COVID vaccination appointments in Ontario.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23143629'/%3E%3Cpath d='M8 8l8 9 8-9M16 17v8' stroke='white' stroke-width='3.5' fill='none'/%3E%3C/svg%3E">
-<link rel="preload" href="./fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f2a44'/%3E%3Cpath d='M8 8l8 9 8-9M16 17v8' stroke='white' stroke-width='3.5' fill='none'/%3E%3C/svg%3E">
+<link rel="preload" href="./fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="./stylesheet/main.css">
 </head>
 <body>
@@ -25,19 +25,20 @@
 <header class="case-top"><div class="wrap"><h1>One place to book a vaccine in Ontario</h1><p>Booking a COVID shot meant working out which of many systems to use. We designed a single app to book, change and prove an appointment.</p></div></header>
 <div class="wrap">
 <dl class="facts"><div><dt>My role</dt><dd>Heuristic evaluation, concept for the integrated system, reusable components</dd></div><div><dt>Methods</dt><dd>Heuristic evaluation, user flows, style guide, high-fidelity prototyping</dd></div><div><dt>Team</dt><dd>Yidan Wang, Azhar Nazir, Declan Baxter, Ketan Kulkarni, Morgana Da Rocha Mella</dd></div><div><dt>When</dt><dd>May to August 2022, course project at Humber College</dd></div></dl>
-<section class="step"><h2>The problem</h2><div><p>I evaluated the existing booking experience in Ontario and found two main issues.</p>
+<section class="step"><h2>What was the problem?</h2><div><p>I evaluated the existing booking experience in Ontario and found two main issues.</p>
 <h3>Fragmented systems</h3><p>Provincial, regional and municipal authorities each ran their own booking platform. People had to work out which one applied to them, and could end up with overlapping reservations.</p>
 <h3>Hard to use, harder to change</h3><p>Booking asked for too much information, and rescheduling meant logging in to a separate portal, often with a health card and a confirmation code in hand.</p></div></section>
-<section class="step"><h2>The goals</h2><div><p>We narrowed the design to the two goals that mattered most to people.</p>
-<h3>Book an appointment</h3><ol class="flow"><li>Log in or sign up</li><li>Start a booking</li><li>Choose by date or clinic</li><li>Confirm</li></ol>
-<h3>Change an appointment</h3><ol class="flow"><li>Open the appointment</li><li>Reschedule or cancel</li><li>Confirm the change</li></ol></div></section>
-<section class="step"><h2>The design</h2><div><p>We chose low-saturation colors to keep a stressful task calm, and reusable components to keep 24 pages consistent.</p><div class="shots"><figure><img src="./img/covid-acct.webp" loading="lazy" alt="App screens: enter details once"><h3>Enter details once</h3><p>A secure account stores the long form, so people don't retype their postal code and birth date every visit.</p></figure><figure><img src="./img/covid-home.webp" loading="lazy" alt="App screens: see everything at a glance"><h3>See everything at a glance</h3><p>The home screen shows upcoming appointments, with booking, cancelling and rescheduling in one place.</p></figure><figure><img src="./img/covid-booking.webp" loading="lazy" alt="App screens: start with a date or a clinic"><h3>Start with a date or a clinic</h3><p>People can choose a time first or pick a clinic from a list or map. Both paths lead to a booking.</p></figure><figure><img src="./img/covid-confirmation.webp" loading="lazy" alt="App screens: know that it worked"><h3>Know that it worked</h3><p>A clear confirmation shows the booking number, time, place and required documents.</p></figure><figure><img src="./img/covid-modify.webp" loading="lazy" alt="App screens: change plans safely"><h3>Change plans safely</h3><p>People can reschedule or cancel at any time. A warning step prevents losing a spot by accident.</p></figure><figure><img src="./img/covid-code.webp" loading="lazy" alt="App screens: keep records together"><h3>Keep records together</h3><p>Vaccination details and the QR code sit in the same app, with no second system to log in to.</p></figure></div></div></section>
-<section class="step"><h2>Try it</h2><div><iframe class="proto" loading="lazy" title="Clickable vaccine booking prototype in Figma" allowfullscreen src="https://www.figma.com/embed?embed_host=share&amp;url=https%3A%2F%2Fwww.figma.com%2Fproto%2FFDIw3CPANxmuPTskGWpVci%2FHi-Fi-Prototype---UXD-5211%3Fnode-id%3D62%253A893%26scaling%3Dscale-down%26page-id%3D37%253A4050%26starting-point-node-id%3D62%253A893%26show-proto-sidebar%3D1"></iframe></div></section>
+<section class="step"><h2>What did you focus on?</h2><div><p>We narrowed the design to the two goals that mattered most to people.</p>
+<div class="pair"><div><h3>Book an appointment</h3><ol class="flow"><li>Log in or sign up</li><li>Start a booking</li><li>Choose by date or clinic</li><li>Confirm</li></ol>
+</div><div><h3>Change an appointment</h3><ol class="flow"><li>Open the appointment</li><li>Reschedule or cancel</li><li>Confirm the change</li></ol></div></div></div></section>
+<section class="step"><h2>What did you design?</h2><div><p>We chose low-saturation colors to keep a stressful task calm, and reusable components to keep 24 pages consistent.</p><div class="shots"><figure><img src="./img/covid-acct.webp" loading="lazy" alt="App screens: enter details once"><h3>Enter details once</h3><p>A secure account stores the long form, so people don't retype their postal code and birth date every visit.</p></figure><figure><img src="./img/covid-home.webp" loading="lazy" alt="App screens: see everything at a glance"><h3>See everything at a glance</h3><p>The home screen shows upcoming appointments, with booking, cancelling and rescheduling in one place.</p></figure><figure><img src="./img/covid-booking.webp" loading="lazy" alt="App screens: start with a date or a clinic"><h3>Start with a date or a clinic</h3><p>People can choose a time first or pick a clinic from a list or map. Both paths lead to a booking.</p></figure><figure><img src="./img/covid-confirmation.webp" loading="lazy" alt="App screens: know that it worked"><h3>Know that it worked</h3><p>A clear confirmation shows the booking number, time, place and required documents.</p></figure><figure><img src="./img/covid-modify.webp" loading="lazy" alt="App screens: change plans safely"><h3>Change plans safely</h3><p>People can reschedule or cancel at any time. A warning step prevents losing a spot by accident.</p></figure><figure><img src="./img/covid-code.webp" loading="lazy" alt="App screens: keep records together"><h3>Keep records together</h3><p>Vaccination details and the QR code sit in the same app, with no second system to log in to.</p></figure></div></div></section>
+<section class="step"><h2>Can I try it?</h2><div><iframe class="proto" loading="lazy" title="Clickable vaccine booking prototype in Figma" allowfullscreen src="https://www.figma.com/embed?embed_host=share&amp;url=https%3A%2F%2Fwww.figma.com%2Fproto%2FFDIw3CPANxmuPTskGWpVci%2FHi-Fi-Prototype---UXD-5211%3Fnode-id%3D62%253A893%26scaling%3Dscale-down%26page-id%3D37%253A4050%26starting-point-node-id%3D62%253A893%26show-proto-sidebar%3D1"></iframe></div></section>
 <nav class="next" aria-label="Case studies"><a href="./index.html#work">All work</a><a href="./Steam.html">Next: Making Steam easier to navigate</a></nav></div>
 </main>
 <footer><div class="wrap">
-<div><h2>Let's talk research</h2><p><a href="mailto:grace.wang.yidan@gmail.com">grace.wang.yidan@gmail.com</a><br><a href="https://www.linkedin.com/in/grace-yidan-wang/">LinkedIn</a></p></div>
-<p class="small">&copy; Yidan Wang. Rebuilt with Claude, December 2026.</p>
+<h2>My turn. What are you trying to find out?</h2>
+<p class="to"><a href="mailto:grace.wang.yidan@gmail.com">grace.wang.yidan@gmail.com</a></p>
+<p class="links"><a href="https://www.linkedin.com/in/grace-yidan-wang/">LinkedIn</a><a href="./Resume_Yidan%20Wang.pdf">Resume (PDF)</a><span>&copy; Yidan Wang</span></p>
 </div></footer>
 </body>
 </html>
