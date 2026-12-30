@@ -1,211 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-   <meta charset="UTF-8">
-   <meta name="viewpoint" content="width=device-width,initial-scale=1.0">
-   <meta name="Author" content="Yidan Wang">
-   <title>Steam Website Redesign</title>
-   <link rel="stylesheet" type="text/css" href="stylesheet/main.css">
-   <link rel="stylesheet" href="./assets/css/fontawesome-all.min.css">
-   <meta name="theme-color" content="#D3ABA5">
-   <style>
-    @font-face{
-        font-family:Qsregular;
-        src:url(./assets/webfonts/Quicksand-Regular.ttf);
-    }
-   </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Making Steam easier to navigate | Yidan Wang</title>
+<meta name="description" content="Case study: usability testing and card sorting to simplify the Steam website.">
+<meta name="author" content="Yidan Wang">
+<meta name="theme-color" content="#143629">
+<meta property="og:title" content="Making Steam easier to navigate | Yidan Wang">
+<meta property="og:description" content="Case study: usability testing and card sorting to simplify the Steam website.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23143629'/%3E%3Cpath d='M8 8l8 9 8-9M16 17v8' stroke='white' stroke-width='3.5' fill='none'/%3E%3C/svg%3E">
+<link rel="preload" href="./fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./stylesheet/main.css">
 </head>
 <body>
-    <nav>
-        <ul>
-            <li><a class="navi-top" href="./index.html">Home</a></li>      
-            <li><a class="navi-top" href="">About Me</a></li>
-            <li><a class="navi-top" href="./Resume_Yidan Wang.pdf" target="_blank">Resume</a></li>
-        </ul>
-    </nav>
-    <div>
-        <img class="banner" src="./images/Steam/Steam_banner2.png" style="width: 1200px; height: 801px; object-fit: scale-down;">
-    </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+<a class="name" href="./index.html">Yidan Wang</a>
+<nav aria-label="Main"><a href="./index.html#experience">Experience</a><a href="./index.html#work">Work</a><a href="./Resume_Yidan%20Wang.pdf">Resume</a></nav>
+</div></header>
+<main id="main">
 
-   
-
-    <main>
-        <div class="bodysection">
-            <div class="sidebar">
-                <div class="sidebar-item">
-                    <ul>
-                        <li><a href="#overview">Overview</a></li>      
-                        <li><a href="#problem">Problem</a></li>
-                        <li><a href="#solution">Solution</a></li>
-                        <li><a href="#designprocess">Design Process</a></li>
-                        <!-- <li><a href="#discover">Discover</a></li>
-                        <li><a href="#ia">Information Architecture</a></li>
-                        <li><a href="#userflow">User Flow</a></li>
-                        <li><a href="#styleguide">Style Guide</a></li>
-                        <li><a href="#wireframe">Wireframe</a></li> -->
-                        <li><a href="#Ideate">Final Design</a></li>
-                        <li><a href="#clickable">Clickable Prototype</a></li>
-                        <li><a href="#next">Next Steps</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="bodysection-top">   
-                    <div class="bodysection-top-box">
-                        <h2 class="bodysection-top-title">Deliverables</h2>
-                        <span>
-                            Information Architecture<br> 
-                            Interviews <br> 
-                            Persona <br> 
-                            Low & High Fidelity Prototype<br>
-                            Usability Testing<br>
-                            Clickable Prototype                        
-                        </span>
-                    </div>
-                    <div class="bodysection-top-box">
-                        <h2 class="bodysection-top-box">Team</h2>
-                        <span>
-                            <b>Yidan Wang</b><br>
-                            Azhar Nazir <br> 
-                            Declan Baxter <br> 
-                            Ketan Kulkarni <br> 
-                            Morgana Da Rocha Mella                         
-                        </span>
-                    </div> 
-                    <div class="bodysection-top-box">
-                        <h2 class="bodysection-top-title">Platform & Tools</h2>
-                        <span>
-                            Platform: Desktop<br>  
-                            Tools: Figma & Google Workspace                
-                        </span>
-                    </div> 
-
-                    <div class="bodysection-top-box">
-                        <h2 class="bodysection-top-title">Timeline</h2>
-                        <span>
-                            4 Months<br>      
-                            Jan - Apr 2022                 
-                        </span>
-                    </div>
-                     
-            </div>
-        <div  class="bodysection-main">
-            <div  id="overview">
-                <h2 >Overview</h2>
-                <span>We were given a task to redesign the user flow for Steam as part of a course assignment, after conducting a series of user research methodologies, we decided to simplify the Navigation System, extending the Game Detail and redesign the Friend Page to bring a better user experience to players.</span>
-            </div>
-            <div id="problem">
-                <h2>Problem</h2>
-                <img class="problem-pic" src="./images/Steam/problem.png" alt="Problem" style="width: 100%; height: 400px; object-fit:contain";>
-                <span>Can one of the largest online video game distributors have bad UX design?<br><br>
-                The answer is YES! Players always find it is confusing to navigate the <a href="https://store.steampowered.com/">Steam website</a>, even for experienced users it is difficult for them to get desired information with a few clicks. Overwhelming information with the lack of consistency and real world matching in labels highly reduce the user experience thus block the business to attract more new users.
-                </span>
-            </div>
-            <div id="solution">
-                <h2>Solution</h2>
-                <span>1. Simplified Information Architecture with consistent terminology.<br>
-                    2. Redesigned Game Details & Friends Section for a smoother user flow.
-                </span>
-            </div>
-            <div id="success">
-                <h2>Success</h2>
-                <span>
-                    Revised prototype received <b>100%</b> success rate during the usability testing.
-                </span>
-            </div>
-            <div id="designprocess">
-                <h2>Design Process</h2>
-                <img src="./images/Steam/Steam_flow chart.png" alt="Design Process" style="width: 100%; height: 200px; object-fit: scale-down";>    
-            </div>
-            <div id="discover">
-                <h2>Discover</h2>
-                <h3>Heuristic Evaluation</h3>
-                <span>
-                    Used to explore areas for improvement on the existing product website. We, as the UX researcher and designer,  did a thorough evaluation of the website based on  5 mostly common user goals and identified various issues. The resulting analysis provided preparation of a suggested information architecture development. 
-                </span>     
-                <img src="./images/Steam/Steam_heuristic.PNG" alt="Design Process" style="width: 100%; height: 400px; object-fit: scale-down";>   
-                <h3>Usability Testing</h3>      
-                <span>
-                    With the above findings in mind, we then conducted a series of usability testings with 10 participants on existing product and discovered the following gaps in user needs:                    
-                </span>
-                <p>
-                    1. <b>Labels and Language: </b>the lack of consistency, familiarity and real-world match with labeling could be confusing for users.
-                    <br>
-                    2.<b>Too Much Information: </b>the excessive amount of information present on the website at all times which users describe as very challenging to understand.
-                </p>
-            </div>
-            <div id="define">
-                <h2>Define</h2>
-                <h3>Information Architecture</h3>
-                <span>1. Simplify Navigation with consistent terminology<br>
-                    2. Redesign Game Details & Friends Section for easier use
-                </span>
-                <img src="./images/Steam/Steam_card sorting.PNG" alt="Design Process" style="width: 100%; height: 400px; object-fit: scale-down";> 
-                <h3>Persona</h3>
-                <span> 
-                    Who are our target users? We deep dived into current user database of Steam to better understand their behavior and needs before ideating the design. Together with the interview data we collected earlier in the discovery phase, we constructed a user persona that best represent our user population.
-                </span> 
-                <img src="./images/Steam/Steam_persona.png" alt="Design Process" style="width: 100%; height: 400px; object-fit: scale-down";> 
-                <h3>User Flow</h3>
-                <span>During the design process, we further revised our user goals down to 3 mostly needed ones as our user research reveals the rest 2 goals were hardly conducted or even noticed by target. </span><br>
-                <span><b>User Goal 1: </b>Find a newly released game.</span>
-                <img src="./images/Steam/Steam_userflow_newgame.png" alt="Design Process" style="width: 100%; height: 200px; object-fit: scale-down";>           
-                <span> User Goal 2: Find a game review.</span>
-                <img src="./images/Steam/Steam_userflow_review.png" alt="Design Process" style="width: 100%; height: 200px; object-fit: scale-down";>  
-                <span> User Goal 3: Send a friend request. </span>
-                <img src="./images/Steam/Steam_userflow_friend.png" alt="Design Process" style="width: 100%; height: 200px; object-fit: scale-down";>      
-            </div>
-            <div >
-                <h2>Ideate</h2>
-                <!-- <h3>Style Guide</h3>
-                <span>1. Simplify Navigation with consistent terminology<br>
-                    2. Redesign Game Details & Friends Section for easier use
-                </span> -->
-
-                <!-- <h3>Wireframe</h3>
-                <span>1. Simplify Navigation with consistent terminology<br>
-                    2. Redesign Game Details & Friends Section for easier use
-                </span> -->
-                <h3 id="Ideate">Prototype</h3>
-                <span>We created 34 new pages  in order to present a new version of the product based on the three main users’ tasks. The prototype includes proposed solutions that were made available from previous research methods, and implemented in the first usability testing. After the team conducted a second round of usability testing, new problems were found and the prototype was adjusted to the final proposed version, below. 
-                </span>
-                <img src="./images/Steam/Steam_prototype_1.png" alt="Prototype" style="width: 100%; height: 500px; object-fit: scale-down";>    
-                <img src="./images/Steam/Steam_prototype_2.png" alt="Prototype" style="width: 100%; height: 500px; object-fit: scale-down";>  
-                <h3 id="clickable">Clickable Prototype</h3>
-                <span> Try the clickable prototype below!   
-                </span><br>
-                <iframe style="border: 1px solid rgba(0, 0, 0, 0.1); border-radius: .625rem;" width="100%" height="700px" margin="auto;" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FyVurTTXvhMxFF2FW7b6zXw%2FPrototype---5111%3Fnode-id%3D433%253A2%26scaling%3Dscale-down%26page-id%3D236%253A3%26starting-point-node-id%3D433%253A2" allowfullscreen></iframe>
-            </div>
-            <div >
-                <h2 id="next">Next Steps</h2>
-                <h3>Extension Pack Page</h3>
-                <span>We found users have difficulty determining what games offer extension packs & the details of the extension pack. <br>
-                Recommendations:<br>
-                1. Include detailed descriptions of expansion pack within Game Details Page. <br>
-                2. Include the appropriate Symbol on the brief Game Preview descriptions (found on New Releases, Top Sellers, etc…). 
-                </span>
-                <h3>Review & Analyze Game Stats</h3>
-                <span>Game stats are difficult to find on the Steam website, have no sort or filter options & smaller games are not included in game stats. 
-                <br>
-                Recommendations:<br>
-                1. Make game stats more visible to users.<br>
-                2. Filter & sort options within the Game Stats page, or an option to export to a spreadsheet. <br>
-                3. Include more games in Game Stats, not just the “Top 10”.
-                </span>
-                <h3>Conclusion</h3>
-                <p>After conducting Card Sorting, Information Architecture revision, and multiple rounds of Usability Testings, our team learned user insights and pain points while using the Steam Website. When applying industry standard design principles to separate research methods, including Usability Testing sessions, our Key Findings emphasize the current issues users experience. </p>
-               <P>The recommendations provided are based on user tasks that we discovered are the foundation of effectively using the Steam Website. </p>
-                <P>We believe that implementing the recommendations in this presentation will provide the current user base with a better overall experience on Steam. With the recommendations made we hope Steam sees better exposure to focused objectives, better engagement from the community, and be more likely to recommend Steam’s service to friends. We also believe that with the implemented changes, new users will have a much better experience. </p>   
-            </div>
-
-    </div>
-    </div>   
-  </div>
-
-        
-
-    </main>
-    <footer class="footer">
-        <div>&copy; Yidan Wang. All rights reserved.</div>       
-    </footer>
-</body>    
+<header class="case-top"><div class="wrap"><h1>Making Steam easier to navigate</h1><p>Even experienced players struggled to find basic information on Steam. We tested why, restructured the navigation, and tested again.</p></div></header>
+<div class="wrap">
+<dl class="facts"><div><dt>My role</dt><dd>Moderated usability sessions, analyzed the results, shaped the new information architecture</dd></div><div><dt>Methods</dt><dd>Heuristic evaluation, usability testing, card sorting, persona, prototyping</dd></div><div><dt>Team</dt><dd>Yidan Wang, Azhar Nazir, Declan Baxter, Ketan Kulkarni, Morgana Da Rocha Mella</dd></div><div><dt>When</dt><dd>January to April 2022, course project at Humber College</dd></div></dl>
+<section class="step"><h2>The problem</h2><div><p>Steam is one of the largest online game stores. Its menus mix genres, themes, hardware and support, with labels that don't always match the words players use. We set out to learn which everyday tasks this made harder.</p>
+<figure><img src="./img/steam-problem.webp" width="830" height="600" loading="lazy" alt="Steam categories menu with overlapping groups circled in red"><figcaption>The original categories menu. Circled groups overlap or sit under unclear headings.</figcaption></figure></div></section>
+<section class="step"><h2>What we tested</h2><div><p>We first reviewed the site against five common user goals and ranked the issues by severity. Then we ran usability sessions on the live site to see where people actually got stuck.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Usability test results"><table><caption>Results on the existing website, by participant.</caption><thead><tr><th scope="col">Task</th><th scope="col">P1</th><th scope="col">P2</th><th scope="col">P3</th><th scope="col">P4</th><th scope="col">P5</th><th scope="col">P6</th><th scope="col">P7</th><th scope="col">P8</th><th scope="col">P9</th><th scope="col">P10</th><th scope="col">P11</th><th scope="col">Passed</th></tr></thead><tbody><tr><th scope="row">Find the most recently released PC game</th><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td class=f>Fail</td><td class=f>Fail</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td class="n">9 of 11</td></tr><tr><th scope="row">Find a featured game and add an extension pack to the cart</th><td class=f>Fail</td><td>Pass</td><td class=f>Fail</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td class=f>Fail</td><td class="n">8 of 11</td></tr><tr><th scope="row">Read a community review</th><td class=f>Fail</td><td class=f>Fail</td><td>Pass</td><td>Pass</td><td class=f>Fail</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td class=f>Fail</td><td class="n">7 of 11</td></tr><tr><th scope="row">Find out when the most users are playing</th><td class=f>Fail</td><td class=f>Fail</td><td>Pass</td><td class=f>Fail</td><td>Pass</td><td>Pass</td><td class=f>Fail</td><td>Pass</td><td>Pass</td><td class=f>Fail</td><td class=f>Fail</td><td class="n">5 of 11</td></tr><tr><th scope="row">Add friends</th><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td class=f>Fail</td><td class="n">10 of 11</td></tr></tbody></table></div>
+<h3>Labels didn't match expectations</h3><p>Inconsistent and unfamiliar wording left people unsure where to go.</p>
+<h3>Every page showed too much</h3><p>Participants described the amount of information on screen as very challenging to understand.</p></div></section>
+<section class="step"><h2>What we changed</h2><div><h3>A simpler structure</h3><p>Through card sorting we grouped scattered items under fewer headings, renamed unclear categories and removed redundant ones.</p>
+<figure><img src="./img/steam-cards.webp" width="1243" height="613" loading="lazy" alt="Card sort showing the original categories and the final grouping"><figcaption>Original categories on the left, final grouping on the right.</figcaption></figure>
+<h3>A tighter scope</h3><p>Our research showed that two of the five goals were rarely attempted or noticed, so we focused the redesign on three: find a newly released game, find a game review, and send a friend request.</p>
+<figure><img src="./img/steam-persona.webp" width="1152" height="902" loading="lazy" alt="Persona of a 28 year old professional who plays with friends"><figcaption>The persona we used to keep the three goals grounded.</figcaption></figure>
+<h3>A testable prototype</h3><p>We designed 34 pages covering the three goals, with new game details and friends sections. A second round of testing surfaced new problems, which we fixed in the final version.</p>
+<figure><a href="./img/steam-prototype.webp"><img src="./img/steam-prototype.webp" loading="lazy" alt="Overview of the prototype pages, grouped by user goal"></a><figcaption>Prototype pages for the final flows. Select the image to enlarge it.</figcaption></figure></div></section>
+<section class="step"><h2>The result</h2><div><p class="lead">The revised prototype reached a 100% success rate in usability testing.</p><p>This result covers the three redesigned tasks in a prototype, so it is evidence for the new flows and not for the whole site.</p>
+<h3>What I would look at next</h3><ul><li>Extension packs: explain what each pack includes and which game version it needs.</li><li>Game stats: make them easier to find, add filters and sorting, and include smaller games.</li></ul></div></section>
+<section class="step"><h2>Try it</h2><div><iframe class="proto" loading="lazy" title="Clickable Steam prototype in Figma" allowfullscreen src="https://www.figma.com/embed?embed_host=share&amp;url=https%3A%2F%2Fwww.figma.com%2Fproto%2FyVurTTXvhMxFF2FW7b6zXw%2FPrototype---5111%3Fnode-id%3D433%253A2%26scaling%3Dscale-down%26page-id%3D236%253A3%26starting-point-node-id%3D433%253A2"></iframe></div></section>
+<nav class="next" aria-label="Case studies"><a href="./index.html#work">All work</a><a href="./CovidApp.html">Next: One place to book a vaccine in Ontario</a></nav></div>
+</main>
+<footer><div class="wrap">
+<div><h2>Let's talk research</h2><p><a href="mailto:grace.wang.yidan@gmail.com">grace.wang.yidan@gmail.com</a><br><a href="https://www.linkedin.com/in/grace-yidan-wang/">LinkedIn</a></p></div>
+<p class="small">&copy; Yidan Wang. Rebuilt with Claude, December 2026.</p>
+</div></footer>
+</body>
 </html>
